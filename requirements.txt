@@ -1,0 +1,12 @@
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+SQLAlchemy==2.1.9
+psycopg[binary]==3.3.9
+PuLP==3.3.2
+httpx==0.29.0
+anthropic==2.14.0
+itsdangerous==2.2.0
+cryptography==50.0.2
+lidl-plus==0.3.5
+tzdata==2026.6
+pydantic==2.14.4

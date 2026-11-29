@@ -1,0 +1,1046 @@
+[
+ {
+  "id": "104",
+  "street": "Ulica Dr. Franje Tuđmana",
+  "number": "30",
+  "zip": "10450",
+  "city": "Jastrebarsko",
+  "lat": 45.6678706,
+  "lon": 15.6475198
+ },
+ {
+  "id": "105",
+  "street": "Zeleno polje",
+  "number": "8 A",
+  "zip": "31000",
+  "city": "Osijek",
+  "lat": 45.5529725,
+  "lon": 18.7315745
+ },
+ {
+  "id": "109",
+  "street": "Vinkovačka ulica",
+  "number": "2A",
+  "zip": "32270",
+  "city": "Županja",
+  "lat": 45.0787774,
+  "lon": 18.6979162
+ },
+ {
+  "id": "110",
+  "street": "Gospodarska",
+  "number": "54",
+  "zip": "42000",
+  "city": "Varaždin",
+  "lat": 46.2897802,
+  "lon": 16.3531946
+ },
+ {
+  "id": "111",
+  "street": "Bizovačka",
+  "number": "1",
+  "zip": "31550",
+  "city": "Valpovo",
+  "lat": 45.648984,
+  "lon": 18.4194631
+ },
+ {
+  "id": "112",
+  "street": "Duga ulica",
+  "number": "111",
+  "zip": "32100",
+  "city": "Vinkovci",
+  "lat": 45.2901548,
+  "lon": 18.7935876
+ },
+ {
+  "id": "113",
+  "street": "Budačka ulica",
+  "number": "22",
+  "zip": "53000",
+  "city": "Gospić",
+  "lat": 44.5538517,
+  "lon": 15.3792408
+ },
+ {
+  "id": "114",
+  "street": "Zagrebačka",
+  "number": "49 f",
+  "zip": "44000",
+  "city": "Sisak",
+  "lat": 45.4965766,
+  "lon": 16.3601128
+ },
+ {
+  "id": "118",
+  "street": "Sisačka",
+  "number": "1a",
+  "zip": "44250",
+  "city": "Petrinja",
+  "lat": 45.4416076,
+  "lon": 16.2964188
+ },
+ {
+  "id": "120",
+  "street": "Ulica Splitska",
+  "number": "57 c",
+  "zip": "20350",
+  "city": "Metković",
+  "lat": 43.0534591,
+  "lon": 17.6377761
+ },
+ {
+  "id": "121",
+  "street": "Križevačka ulica",
+  "number": "21",
+  "zip": "48000",
+  "city": "Koprivnica",
+  "lat": 46.1594392,
+  "lon": 16.8247525
+ },
+ {
+  "id": "124",
+  "street": "Zelenice",
+  "number": "41",
+  "zip": "52220",
+  "city": "Labin",
+  "lat": 45.0886868,
+  "lon": 14.1259761
+ },
+ {
+  "id": "125",
+  "street": "Fra Pavla Vučkovića",
+  "number": "17",
+  "zip": "21230",
+  "city": "Sinj",
+  "lat": 43.6955832,
+  "lon": 16.6415503
+ },
+ {
+  "id": "126",
+  "street": "Kralja P. Krešimira IV",
+  "number": "4 b",
+  "zip": "44320",
+  "city": "Kutina",
+  "lat": 45.4830695,
+  "lon": 16.777505
+ },
+ {
+  "id": "127",
+  "street": "Hektorovićeva",
+  "number": "38 C",
+  "zip": "21210",
+  "city": "Solin",
+  "lat": 43.5315527,
+  "lon": 16.4918802
+ },
+ {
+  "id": "128",
+  "street": "Ulica kralja Petra Svačića",
+  "number": "11",
+  "zip": "35400",
+  "city": "Nova Gradiška",
+  "lat": 45.2535024,
+  "lon": 17.3878397
+ },
+ {
+  "id": "129",
+  "street": "Josipa J. Strossmayera",
+  "number": "89",
+  "zip": "31500",
+  "city": "Našice",
+  "lat": 45.4914948,
+  "lon": 18.0950435
+ },
+ {
+  "id": "130",
+  "street": "Put Lore",
+  "number": "4",
+  "zip": "21000",
+  "city": "Split",
+  "lat": 43.5222724,
+  "lon": 16.4362167
+ },
+ {
+  "id": "131",
+  "street": "Crna rika",
+  "number": "7",
+  "zip": "20340",
+  "city": "Ploče",
+  "lat": 43.0495411,
+  "lon": 17.4376339
+ },
+ {
+  "id": "132",
+  "street": "Ulica grada Vukovara",
+  "number": "11",
+  "zip": "48350",
+  "city": "Đurđevac",
+  "lat": 46.0308986,
+  "lon": 17.0649241
+ },
+ {
+  "id": "133",
+  "street": "Glavina Donja",
+  "number": "346",
+  "zip": "21260",
+  "city": "Imotski",
+  "lat": 43.4393003,
+  "lon": 17.2052716
+ },
+ {
+  "id": "135",
+  "street": "Oreškovićeva",
+  "number": "3C",
+  "zip": "10000",
+  "city": "Zagreb",
+  "lat": 45.7600329,
+  "lon": 15.9837079
+ },
+ {
+  "id": "136",
+  "street": "4. Gardijske brigade",
+  "number": "42",
+  "zip": "22300",
+  "city": "Knin",
+  "lat": 44.0393277,
+  "lon": 16.2021108
+ },
+ {
+  "id": "139",
+  "street": "Ulica kralja Tomislava",
+  "number": "48",
+  "zip": "31300",
+  "city": "Beli Manastir",
+  "lat": 45.7713839,
+  "lon": 18.6064202
+ },
+ {
+  "id": "141",
+  "street": "Vukovarska ulica",
+  "number": "32",
+  "zip": "31540",
+  "city": "Donji Miholjac",
+  "lat": 45.7615828,
+  "lon": 18.1706378
+ },
+ {
+  "id": "142",
+  "street": "Benka Benkovića",
+  "number": "17",
+  "zip": "23000",
+  "city": "Zadar",
+  "lat": 44.1244343,
+  "lon": 15.2370277
+ },
+ {
+  "id": "143",
+  "street": "Marmontova aleja",
+  "number": "6",
+  "zip": "47000",
+  "city": "Karlovac",
+  "lat": 45.4946246,
+  "lon": 15.5371233
+ },
+ {
+  "id": "144",
+  "street": "Ulica Ivana Gorana Kovačića",
+  "number": "18",
+  "zip": "42240",
+  "city": "Ivanec",
+  "lat": 46.2292936,
+  "lon": 16.1202595
+ },
+ {
+  "id": "145",
+  "street": "Tomislava Macana",
+  "number": "7",
+  "zip": "20000",
+  "city": "Dubrovnik",
+  "lat": 42.6307858,
+  "lon": 18.1648006
+ },
+ {
+  "id": "147",
+  "street": "Labinska ulica",
+  "number": "2 A",
+  "zip": "52100",
+  "city": "Pula",
+  "lat": 44.8673203,
+  "lon": 13.8446225
+ },
+ {
+  "id": "148",
+  "street": "Ulica kralja Zvonimira",
+  "number": "14",
+  "zip": "33520",
+  "city": "Slatina",
+  "lat": 45.7043174,
+  "lon": 17.7044476
+ },
+ {
+  "id": "150",
+  "street": "Trg Križnog Puta",
+  "number": "5",
+  "zip": "43500",
+  "city": "Daruvar",
+  "lat": 45.5884367,
+  "lon": 17.2186265
+ },
+ {
+  "id": "152",
+  "street": "Zagrebačka ulica",
+  "number": "10",
+  "zip": "10340",
+  "city": "Vrbovec",
+  "lat": 45.8819269,
+  "lon": 16.3998091
+ },
+ {
+  "id": "153",
+  "street": "Stjepana Radića",
+  "number": "68",
+  "zip": "33000",
+  "city": "Virovitica",
+  "lat": 45.8276568,
+  "lon": 17.3924069
+ },
+ {
+  "id": "154",
+  "street": "Cesta dr. Franje Tuđmana",
+  "number": "346",
+  "zip": "21212",
+  "city": "Kaštela",
+  "lat": 43.5479578,
+  "lon": 16.4113959
+ },
+ {
+  "id": "155",
+  "street": "Poljička cesta",
+  "number": "37",
+  "zip": "21000",
+  "city": "Split",
+  "lat": 43.5079505,
+  "lon": 16.4701748
+ },
+ {
+  "id": "156",
+  "street": "Benkovačka cesta",
+  "number": "2",
+  "zip": "23000",
+  "city": "Zadar",
+  "lat": 44.1033645,
+  "lon": 15.2649518
+ },
+ {
+  "id": "157",
+  "street": "Lomošćanska cesta",
+  "number": "24",
+  "zip": "47300",
+  "city": "Ogulin",
+  "lat": 45.256302,
+  "lon": 15.2343751
+ },
+ {
+  "id": "158",
+  "street": "Velimira Škorpika",
+  "number": "25",
+  "zip": "10000",
+  "city": "Zagreb",
+  "lat": 45.7975716,
+  "lon": 15.8614666
+ },
+ {
+  "id": "159",
+  "street": "Braće Božić",
+  "number": "4 A",
+  "zip": "52210",
+  "city": "Rovinj",
+  "lat": 45.0799713,
+  "lon": 13.6564225
+ },
+ {
+  "id": "165",
+  "street": "Industrijska ulica",
+  "number": "16A",
+  "zip": "34000",
+  "city": "Požega",
+  "lat": 45.3380305,
+  "lon": 17.6850238
+ },
+ {
+  "id": "166",
+  "street": "Put Gaćeleza",
+  "number": "3 a",
+  "zip": "22211",
+  "city": "Vodice",
+  "lat": 43.7667685,
+  "lon": 15.7742403
+ },
+ {
+  "id": "169",
+  "street": "Kralja Zvonimira",
+  "number": "4",
+  "zip": "53220",
+  "city": "Otočac",
+  "lat": 44.8691235,
+  "lon": 15.2439308
+ },
+ {
+  "id": "170",
+  "street": "Oranički odvojak",
+  "number": "1",
+  "zip": "10000",
+  "city": "Zagreb",
+  "lat": 45.8106079,
+  "lon": 15.9086458
+ },
+ {
+  "id": "172",
+  "street": "Ulica Kaetana Knežića",
+  "number": "2",
+  "zip": "53270",
+  "city": "Senj",
+  "lat": 44.9860335,
+  "lon": 14.9133508
+ },
+ {
+  "id": "174",
+  "street": "Ulica Nikole Tesle",
+  "number": "2",
+  "zip": "48260",
+  "city": "Križevci",
+  "lat": 46.0209967,
+  "lon": 16.5367676
+ },
+ {
+  "id": "177",
+  "street": "Dr. Ante Starčevića",
+  "number": "27",
+  "zip": "47000",
+  "city": "Karlovac",
+  "lat": 45.499567,
+  "lon": 15.5466299
+ },
+ {
+  "id": "180",
+  "street": "Osječka",
+  "number": "67 A",
+  "zip": "51000",
+  "city": "Rijeka",
+  "lat": 45.3477327,
+  "lon": 14.4197242
+ },
+ {
+  "id": "181",
+  "street": "PLANO-AERODROM",
+  "number": "1 pr",
+  "zip": "21220",
+  "city": "Trogir",
+  "lat": 43.5347207,
+  "lon": 16.2851167
+ },
+ {
+  "id": "182",
+  "street": "Ulica Anđelke i Belizara Božikovića",
+  "number": "2",
+  "zip": "10370",
+  "city": "Dugo Selo",
+  "lat": 45.8051876,
+  "lon": 16.2262035
+ },
+ {
+  "id": "183",
+  "street": "Priljevo",
+  "number": "30 A",
+  "zip": "32000",
+  "city": "Vukovar",
+  "lat": 45.3679811,
+  "lon": 18.9736423
+ },
+ {
+  "id": "184",
+  "street": "Jadranska magistrala",
+  "number": "1a",
+  "zip": "23210",
+  "city": "Biograd na Moru",
+  "lat": 43.9445746,
+  "lon": 15.453643
+ },
+ {
+  "id": "187",
+  "street": "43. istarske divizije",
+  "number": "11A",
+  "zip": "52000",
+  "city": "Pazin",
+  "lat": 45.2374181,
+  "lon": 13.9342444
+ },
+ {
+  "id": "188",
+  "street": "Velimira Škorpika",
+  "number": "10",
+  "zip": "22000",
+  "city": "Šibenik",
+  "lat": 43.7101798,
+  "lon": 15.9093501
+ },
+ {
+  "id": "190",
+  "street": "Zagrebačka ulica",
+  "number": "51",
+  "zip": "44330",
+  "city": "Novska",
+  "lat": 45.3446725,
+  "lon": 16.9718757
+ },
+ {
+  "id": "191",
+  "street": "Ulica grada Wirgesa",
+  "number": "20",
+  "zip": "10430",
+  "city": "Samobor",
+  "lat": 45.8098199,
+  "lon": 15.7150721
+ },
+ {
+  "id": "192",
+  "street": "Ulica 144.brigade Hrvatske vojske",
+  "number": "1",
+  "zip": "10360",
+  "city": "Sesvete",
+  "lat": 45.8134918,
+  "lon": 16.1052477
+ },
+ {
+  "id": "193",
+  "street": "Ulica Europske zajednice",
+  "number": "2",
+  "zip": "21300",
+  "city": "Makarska",
+  "lat": 43.2886996,
+  "lon": 17.0237796
+ },
+ {
+  "id": "194",
+  "street": "Majdekova ulica",
+  "number": "47",
+  "zip": "10310",
+  "city": "Ivanić-Grad",
+  "lat": 45.7064865,
+  "lon": 16.3935327
+ },
+ {
+  "id": "195",
+  "street": "Kukuljanovo",
+  "number": "348",
+  "zip": "51227",
+  "city": "Kukuljanovo",
+  "lat": 45.3228874,
+  "lon": 14.5198036
+ },
+ {
+  "id": "196",
+  "street": "Nova cesta",
+  "number": "7",
+  "zip": "10000",
+  "city": "Zagreb",
+  "lat": 45.8075789,
+  "lon": 15.954369
+ },
+ {
+  "id": "197",
+  "street": "Dubrava",
+  "number": "33",
+  "zip": "10000",
+  "city": "Zagreb",
+  "lat": 45.8263694,
+  "lon": 16.0436747
+ },
+ {
+  "id": "198",
+  "street": "Ive Robića",
+  "number": "4",
+  "zip": "10000",
+  "city": "Zagreb",
+  "lat": 45.7726158,
+  "lon": 15.951647
+ },
+ {
+  "id": "199",
+  "street": "Žedno - Drage",
+  "number": "15",
+  "zip": "21400",
+  "city": "Supetar",
+  "lat": 43.3845878,
+  "lon": 16.5521114
+ },
+ {
+  "id": "200",
+  "street": "Ulica Proštinske bune",
+  "number": "20",
+  "zip": "52100",
+  "city": "Pula",
+  "lat": 44.8673203,
+  "lon": 13.8446225
+ },
+ {
+  "id": "202",
+  "street": "Vojvodići",
+  "number": "1",
+  "zip": "10431",
+  "city": "Sveta Nedelja",
+  "lat": 45.8053617,
+  "lon": 15.8076678
+ },
+ {
+  "id": "203",
+  "street": "Trg hrvatskog proljeća",
+  "number": "9",
+  "zip": "35000",
+  "city": "Slavonski Brod",
+  "lat": 45.1624712,
+  "lon": 18.013093
+ },
+ {
+  "id": "204",
+  "street": "Športska",
+  "number": "7",
+  "zip": "40000",
+  "city": "Čakovec",
+  "lat": 46.387781,
+  "lon": 16.420611
+ },
+ {
+  "id": "205",
+  "street": "Omladinska",
+  "number": "1   A",
+  "zip": "51550",
+  "city": "Mali Lošinj",
+  "lat": 44.5300168,
+  "lon": 14.4673864
+ },
+ {
+  "id": "206",
+  "street": "Kvarnerska cesta",
+  "number": "53",
+  "zip": "51211",
+  "city": "Matulji",
+  "lat": 45.3586367,
+  "lon": 14.3308931
+ },
+ {
+  "id": "207",
+  "street": "Bana Josipa Jelačića",
+  "number": "19",
+  "zip": "22000",
+  "city": "Šibenik",
+  "lat": 43.7464337,
+  "lon": 15.8945718
+ },
+ {
+  "id": "208",
+  "street": "Mel",
+  "number": "1 A",
+  "zip": "51250",
+  "city": "Novi Vinodolski",
+  "lat": 45.1283843,
+  "lon": 14.7870381
+ },
+ {
+  "id": "209",
+  "street": "Risnjačka ulica",
+  "number": "1",
+  "zip": "10000",
+  "city": "Zagreb",
+  "lat": 45.8404537,
+  "lon": 16.0515536
+ },
+ {
+  "id": "210",
+  "street": "Zadarska ulica",
+  "number": "79",
+  "zip": "10000",
+  "city": "Zagreb",
+  "lat": 45.79276,
+  "lon": 15.9449699
+ },
+ {
+  "id": "211",
+  "street": "Bana Jelačića",
+  "number": "41",
+  "zip": "31400",
+  "city": "Đakovo",
+  "lat": 45.3135379,
+  "lon": 18.4108901
+ },
+ {
+  "id": "212",
+  "street": "Slavenskog",
+  "number": "1",
+  "zip": "10000",
+  "city": "Zagreb",
+  "lat": 45.7961879,
+  "lon": 15.9005312
+ },
+ {
+  "id": "213",
+  "street": "Ulica J. J. Strossmayera",
+  "number": "350",
+  "zip": "31000",
+  "city": "Osijek",
+  "lat": 45.6580433,
+  "lon": 18.2919317
+ },
+ {
+  "id": "214",
+  "street": "Lujzinska cesta",
+  "number": "40",
+  "zip": "51300",
+  "city": "Delnice",
+  "lat": 45.3950183,
+  "lon": 14.8042685
+ },
+ {
+  "id": "215",
+  "street": "Nikole Tesle",
+  "number": "16 A",
+  "zip": "21000",
+  "city": "Split",
+  "lat": 43.5143418,
+  "lon": 16.4299699
+ },
+ {
+  "id": "216",
+  "street": "Radnička",
+  "number": "35",
+  "zip": "51000",
+  "city": "Rijeka",
+  "lat": 45.3165428,
+  "lon": 14.4728571
+ },
+ {
+  "id": "217",
+  "street": "Lastovska ulica",
+  "number": "42",
+  "zip": "10000",
+  "city": "Zagreb",
+  "lat": 45.7908516,
+  "lon": 15.9990348
+ },
+ {
+  "id": "220",
+  "street": "Ulica Frana Galovića",
+  "number": "7 a",
+  "zip": "49000",
+  "city": "Krapina",
+  "lat": 46.1561902,
+  "lon": 15.8742859
+ },
+ {
+  "id": "223",
+  "street": "Petra Jurčića",
+  "number": "2a",
+  "zip": "51000",
+  "city": "Rijeka",
+  "lat": 45.3428292,
+  "lon": 14.3900799
+ },
+ {
+  "id": "225",
+  "street": "Ulica kardinala Alojzija Stepinca",
+  "number": "64",
+  "zip": "10290",
+  "city": "Zaprešić",
+  "lat": 45.8511882,
+  "lon": 15.8079469
+ },
+ {
+  "id": "226",
+  "street": "Furićevo",
+  "number": "23",
+  "zip": "51216",
+  "city": "Viškovo",
+  "lat": 45.3708051,
+  "lon": 14.3881955
+ },
+ {
+  "id": "227",
+  "street": "Munida",
+  "number": "3 c",
+  "zip": "52203",
+  "city": "Medulin",
+  "lat": 44.8233635,
+  "lon": 13.9315809
+ },
+ {
+  "id": "228",
+  "street": "Aleja Javora",
+  "number": "3",
+  "zip": "10000",
+  "city": "Zagreb",
+  "lat": 45.8282689,
+  "lon": 16.0696359
+ },
+ {
+  "id": "229",
+  "street": "Vršanska",
+  "number": "18 A",
+  "zip": "51500",
+  "city": "Krk",
+  "lat": 45.0349432,
+  "lon": 14.5676443
+ },
+ {
+  "id": "230",
+  "street": "Kralja Tomislava",
+  "number": "109 c",
+  "zip": "51260",
+  "city": "Crikvenica",
+  "lat": 45.1876646,
+  "lon": 14.6809118
+ },
+ {
+  "id": "231",
+  "street": "Svetog Leopolda Bogdana Mandića",
+  "number": "33 A",
+  "zip": "31000",
+  "city": "Osijek",
+  "lat": 45.54901,
+  "lon": 18.6675884
+ },
+ {
+  "id": "232",
+  "street": "Slavonska cesta",
+  "number": "12",
+  "zip": "43000",
+  "city": "Bjelovar",
+  "lat": 45.891312,
+  "lon": 16.8527341
+ },
+ {
+  "id": "233",
+  "street": "Donje Svetice",
+  "number": "46",
+  "zip": "10000",
+  "city": "Zagreb",
+  "lat": 45.8017896,
+  "lon": 16.0136661
+ },
+ {
+  "id": "234",
+  "street": "Ulica Josipa Broza Tita",
+  "number": "17",
+  "zip": "49210",
+  "city": "Zabok",
+  "lat": 46.0233216,
+  "lon": 15.9064954
+ },
+ {
+  "id": "239",
+  "street": "Ulica Poduzetnika",
+  "number": "3",
+  "zip": "52470",
+  "city": "Umag-Umago",
+  "lat": 45.4339679,
+  "lon": 13.5325581
+ },
+ {
+  "id": "240",
+  "street": "Ulica kneza Ljudevita Posavskog",
+  "number": "55",
+  "zip": "10410",
+  "city": "Velika Gorica",
+  "lat": 45.7148787,
+  "lon": 16.0612671
+ },
+ {
+  "id": "243",
+  "street": "Sisačka ulica",
+  "number": "39D",
+  "zip": "10410",
+  "city": "Velika Gorica",
+  "lat": 45.709082,
+  "lon": 16.0833969
+ },
+ {
+  "id": "244",
+  "street": "Osječka ulica",
+  "number": "280c",
+  "zip": "35000",
+  "city": "Slavonski Brod",
+  "lat": 45.1737221,
+  "lon": 18.0501696
+ },
+ {
+  "id": "245",
+  "street": "Stjepana Radića",
+  "number": "31",
+  "zip": "40000",
+  "city": "Čakovec",
+  "lat": 46.3885441,
+  "lon": 16.4477572
+ },
+ {
+  "id": "246",
+  "street": "Ilica",
+  "number": "201",
+  "zip": "10000",
+  "city": "Zagreb",
+  "lat": 45.8130931,
+  "lon": 15.9433179
+ },
+ {
+  "id": "248",
+  "street": "Huzjanova ulica",
+  "number": "4",
+  "zip": "10090",
+  "city": "Zagreb",
+  "lat": 45.8151192,
+  "lon": 15.8668212
+ },
+ {
+  "id": "249",
+  "street": "Kralja Držislava",
+  "number": "24",
+  "zip": "21000",
+  "city": "Split",
+  "lat": 43.5056824,
+  "lon": 16.5077822
+ },
+ {
+  "id": "250",
+  "street": "Ljubljanska avenija",
+  "number": "2",
+  "zip": "10090",
+  "city": "Zagreb",
+  "lat": 45.7979907,
+  "lon": 15.8909799
+ },
+ {
+  "id": "251",
+  "street": "Mate Vlašića",
+  "number": "48",
+  "zip": "52440",
+  "city": "Poreč",
+  "lat": 45.2307051,
+  "lon": 13.6197064
+ },
+ {
+  "id": "252",
+  "street": "Optujska ulica",
+  "number": "74",
+  "zip": "42000",
+  "city": "Varaždin",
+  "lat": 46.3189979,
+  "lon": 16.3135491
+ },
+ {
+  "id": "253",
+  "street": "Vukovarska ulica",
+  "number": "190",
+  "zip": "21000",
+  "city": "Split",
+  "lat": 43.5117148,
+  "lon": 16.4573128
+ },
+ {
+  "id": "255",
+  "street": "Kobiljačka cesta",
+  "number": "54",
+  "zip": "10360",
+  "city": "Zagreb",
+  "lat": 45.8231477,
+  "lon": 16.1556534
+ },
+ {
+  "id": "256",
+  "street": "Radnička cesta",
+  "number": "232",
+  "zip": "10000",
+  "city": "Zagreb",
+  "lat": 45.7760839,
+  "lon": 16.0576312
+ },
+ {
+  "id": "257",
+  "street": "Put Murvice",
+  "number": "18",
+  "zip": "23000",
+  "city": "Zadar",
+  "lat": 44.1089499,
+  "lon": 15.2387654
+ },
+ {
+  "id": "259",
+  "street": "Sv. Leopolda Mandića",
+  "number": "17",
+  "zip": "21204",
+  "city": "Dugopolje",
+  "lat": 43.5878512,
+  "lon": 16.5709629
+ },
+ {
+  "id": "260",
+  "street": "Grana",
+  "number": "150 4",
+  "zip": "42220",
+  "city": "Novi Marof",
+  "lat": 46.1578339,
+  "lon": 16.332753
+ },
+ {
+  "id": "265",
+  "street": "Ulica Franje Glada",
+  "number": "13",
+  "zip": "40323",
+  "city": "Prelog",
+  "lat": 46.3436345,
+  "lon": 16.6104517
+ },
+ {
+  "id": "266",
+  "street": "Ulica Pušća",
+  "number": "150",
+  "zip": "51511",
+  "city": "Omišalj",
+  "lat": 45.2152286,
+  "lon": 14.5580265
+ },
+ {
+  "id": "268",
+  "street": "Ulica II Istarske Brigade",
+  "number": "27",
+  "zip": "52420",
+  "city": "Buzet",
+  "lat": 45.4074557,
+  "lon": 13.9643336
+ },
+ {
+  "id": "269",
+  "street": "Ulica Julija Knifera",
+  "number": "10",
+  "zip": "10020",
+  "city": "Zagreb",
+  "lat": 45.7795644,
+  "lon": 15.9813104
+ },
+ {
+  "id": "270",
+  "street": "Ulica žrtava fašizma",
+  "number": "1",
+  "zip": "42230",
+  "city": "Ludbreg",
+  "lat": 46.2487764,
+  "lon": 16.6253386
+ },
+ {
+  "id": "274",
+  "street": "Ulica benkovačke bojne",
+  "number": "1A",
+  "zip": "23420",
+  "city": "Benkovac",
+  "lat": 44.0249841,
+  "lon": 15.6172615
+ }
+]
